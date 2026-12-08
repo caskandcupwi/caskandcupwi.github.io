@@ -302,3 +302,50 @@ main { max-width: var(--wide); margin: 0 auto; padding: 2rem 1.25rem 3.5rem; }
   .site-footer { color: #000; background: #fff; }
   body { background: #fff; }
 }
+
+/* Newsletter signup (Kit) */
+.signup { margin: 0 0 1.4rem; max-width: 34rem; }
+.signup-title { margin: 0 0 0.5rem; color: var(--header-ink); font-weight: 600; }
+.signup-form { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.signup-form input[type="email"] {
+  flex: 1 1 14rem;
+  min-width: 0;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid #6b5646;
+  border-radius: var(--radius);
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+}
+.signup-form button {
+  padding: 0.55rem 1rem;
+  border: 1px solid var(--amber);
+  border-radius: var(--radius);
+  background: var(--amber);
+  color: #fff8ef;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.signup-form button:hover { background: var(--amber-dark); }
+.signup-note { margin: 0.5rem 0 0; font-size: 0.82rem; color: #b9a690; }
+
+.signup-page {
+  margin: 1.6rem 0;
+  padding: 1.1rem 1.2rem;
+  background: var(--header);
+  border-radius: var(--radius);
+}
+.signup-page .signup-title { font-family: var(--sans); }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
