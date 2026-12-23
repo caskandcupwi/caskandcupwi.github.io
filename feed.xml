@@ -6,6 +6,20 @@
     <description>Practical guides to coffee and American whiskey, written in Wisconsin.</description>
     <language>en-us</language>
     <item>
+      <title>How to Make AeroPress Coffee at Home</title>
+      <link>https://caskandcupwi.github.io/posts/aeropress-coffee-guide/</link>
+      <guid>https://caskandcupwi.github.io/posts/aeropress-coffee-guide/</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 -0600</pubDate>
+      <description>A simple AeroPress method for home, with a starting ratio, grind size, water temperature, standard and inverted brewing, and fixes for common problems.</description>
+    </item>
+    <item>
+      <title>Bourbon vs. Rye vs. Tennessee Whiskey: What's the Difference?</title>
+      <link>https://caskandcupwi.github.io/posts/bourbon-vs-rye-vs-tennessee-whiskey/</link>
+      <guid>https://caskandcupwi.github.io/posts/bourbon-vs-rye-vs-tennessee-whiskey/</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 -0600</pubDate>
+      <description>How bourbon, rye whiskey, and Tennessee whiskey differ in grain, legal requirements, production, and typical flavor, and how to choose between them.</description>
+    </item>
+    <item>
       <title>Coffee Grind Size Guide: Which Grind for Which Brew Method</title>
       <link>https://caskandcupwi.github.io/posts/coffee-grind-size-guide/</link>
       <guid>https://caskandcupwi.github.io/posts/coffee-grind-size-guide/</guid>
@@ -32,6 +46,27 @@
       <guid>https://caskandcupwi.github.io/posts/how-bourbon-is-made/</guid>
       <pubDate>Wed, 23 Dec 2026 08:00:00 -0600</pubDate>
       <description>A plain-language walk through how bourbon is made, from the mash bill and fermentation to distillation, new charred oak barrels, aging, and bottling.</description>
+    </item>
+    <item>
+      <title>How to Keep Coffee Beans Fresh at Home</title>
+      <link>https://caskandcupwi.github.io/posts/how-to-keep-coffee-beans-fresh/</link>
+      <guid>https://caskandcupwi.github.io/posts/how-to-keep-coffee-beans-fresh/</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 -0600</pubDate>
+      <description>Why coffee goes stale, how air, moisture, heat, and light affect beans, and simple storage habits that help coffee taste its best for longer.</description>
+    </item>
+    <item>
+      <title>How to Make an Old Fashioned at Home</title>
+      <link>https://caskandcupwi.github.io/posts/how-to-make-an-old-fashioned/</link>
+      <guid>https://caskandcupwi.github.io/posts/how-to-make-an-old-fashioned/</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 -0600</pubDate>
+      <description>A simple Old Fashioned recipe, the ingredients and tools you need, step-by-step instructions, common variations, and fixes for a drink that is too sweet, too strong, or too diluted.</description>
+    </item>
+    <item>
+      <title>How to Taste Bourbon: A Simple Approach for Beginners</title>
+      <link>https://caskandcupwi.github.io/posts/how-to-taste-bourbon/</link>
+      <guid>https://caskandcupwi.github.io/posts/how-to-taste-bourbon/</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 -0600</pubDate>
+      <description>A step-by-step approach to tasting bourbon, including glassware, looking, smelling, sipping, adding water, and keeping simple notes.</description>
     </item>
     <item>
       <title>How to Store Bourbon and Keep an Open Bottle in Good Shape</title>
